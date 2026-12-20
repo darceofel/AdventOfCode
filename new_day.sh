@@ -30,7 +30,7 @@ cat > "$dir/utils.go" <<EOF
 package $pkg
 EOF
 
-touch "$dir/input.txt"
+touch "$dir/input.txt" "$dir/test.txt"
 
 sed -i "" "/^import (/a\\
 	\"advent_of_code/$year/day$n\"

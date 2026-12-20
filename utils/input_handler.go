@@ -29,13 +29,20 @@ func ReadFileLinesFormatted[T any](path string, f func(s string) T) []T {
 	return result
 }
 
-// Per-day layout: day<N>/input.txt. Test mode (day == "-1") reads year-root _test.txt.
+const testSuffix = ":test"
+
+// TestInput marks a day so GetDayInput* reads its example input instead of the real one.
+func TestInput(day string) string {
+	return day + testSuffix
+}
+
+// Per-day layout: day<N>/input.txt, or day<N>/test.txt when the day is marked with TestInput.
 func GetDayInputContent(day string) string {
-	filePath := fmt.Sprintf("day%s/input.txt", day)
-	if day == "-1" {
-		filePath = "_test.txt"
+	file := "input.txt"
+	if d, ok := strings.CutSuffix(day, testSuffix); ok {
+		day, file = d, "test.txt"
 	}
-	return ReadFileContent(filePath)
+	return ReadFileContent(fmt.Sprintf("day%s/%s", day, file))
 }
 
 func GetDayInputLines(day string) []string {

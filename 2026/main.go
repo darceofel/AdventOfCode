@@ -2,6 +2,7 @@ package main
 
 import (
 	"advent_of_code/2026/day1"
+	"advent_of_code/utils"
 	"fmt"
 	"os"
 )
@@ -26,7 +27,7 @@ func main() {
 
 	inputDay := day
 	if len(args) >= 2 && args[1] == "test" {
-		inputDay = "-1"
+		inputDay = utils.TestInput(day)
 	}
 
 	result1, result2 := solutionFunc(inputDay)

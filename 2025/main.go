@@ -11,21 +11,22 @@ import (
 	"advent_of_code/2025/day7"
 	"advent_of_code/2025/day8"
 	"advent_of_code/2025/day9"
+	"advent_of_code/utils"
 	"fmt"
 	"os"
 )
 
 var solutions = map[string]func(string) (string, string){
-    "10": day10.Solution,
-	"9": day9.Solution,
-	"8": day8.Solution,
-	"7": day7.Solution,
-	"6": day6.Solution,
-	"5": day5.Solution,
-	"4": day4.Solution,
-	"3": day3.Solution,
-	"2": day2.Solution,
-	"1": day1.Solution,
+	"10": day10.Solution,
+	"9":  day9.Solution,
+	"8":  day8.Solution,
+	"7":  day7.Solution,
+	"6":  day6.Solution,
+	"5":  day5.Solution,
+	"4":  day4.Solution,
+	"3":  day3.Solution,
+	"2":  day2.Solution,
+	"1":  day1.Solution,
 }
 
 func main() {
@@ -44,7 +45,7 @@ func main() {
 
 	inputDay := day
 	if len(args) >= 2 && args[1] == "test" {
-		inputDay = "-1"
+		inputDay = utils.TestInput(day)
 	}
 
 	result1, result2 := solutionFunc(inputDay)
