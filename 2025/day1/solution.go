@@ -62,7 +62,7 @@ func solution2(lines []string) string {
 }
 
 func Solution(inputNum string) (string, string) {
-	lines := utils.GetInputPathLines(inputNum)
+	lines := utils.GetDayInputLines(inputNum)
 
 	return solution1(lines), solution2(lines)
 }

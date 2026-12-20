@@ -48,7 +48,7 @@ func solution2(input string) string {
 }
 
 func Solution(inputNum string) (string, string) {
-	input := utils.GetInputPathContent(inputNum)
+	input := utils.GetDayInputContent(inputNum)
 
 	return solution1(input), solution2(input)
 }

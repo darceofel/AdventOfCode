@@ -15,7 +15,7 @@ func solution(lines [][]int, length int) string {
 }
 
 func Solution(inputNum string) (string, string) {
-	lines := utils.GetInputPathLinesFormatted(inputNum, func(s string) []int {
+	lines := utils.GetDayInputLinesFormatted(inputNum, func(s string) []int {
 		res := []int{}
 		for _, char := range s {
 			val, _ := strconv.Atoi(string(char))

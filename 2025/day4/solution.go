@@ -33,6 +33,6 @@ func solution2(lines []string) string {
 }
 
 func Solution(day string) (string, string) {
-	lines := utils.GetInputPathLines(day)
+	lines := utils.GetDayInputLines(day)
 	return solution1(lines), solution2(lines)
 }

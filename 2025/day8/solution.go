@@ -116,7 +116,7 @@ func solution2(points []Point) string {
 }
 
 func Solution(day string) (string, string) {
-	points := utils.GetInputPathLinesFormatted(day, func(line string) Point {
+	points := utils.GetDayInputLinesFormatted(day, func(line string) Point {
 		coords := strings.Split(line, ",")
 		X, Y, Z := coords[0], coords[1], coords[2]
 

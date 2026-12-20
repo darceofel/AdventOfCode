@@ -1,16 +1,16 @@
 package main
 
 import (
-    "advent_of_code/solutions/day10"
-	"advent_of_code/solutions/day1"
-	"advent_of_code/solutions/day2"
-	"advent_of_code/solutions/day3"
-	"advent_of_code/solutions/day4"
-	"advent_of_code/solutions/day5"
-	"advent_of_code/solutions/day6"
-	"advent_of_code/solutions/day7"
-	"advent_of_code/solutions/day8"
-	"advent_of_code/solutions/day9"
+	"advent_of_code/2025/day1"
+	"advent_of_code/2025/day10"
+	"advent_of_code/2025/day2"
+	"advent_of_code/2025/day3"
+	"advent_of_code/2025/day4"
+	"advent_of_code/2025/day5"
+	"advent_of_code/2025/day6"
+	"advent_of_code/2025/day7"
+	"advent_of_code/2025/day8"
+	"advent_of_code/2025/day9"
 	"fmt"
 	"os"
 )

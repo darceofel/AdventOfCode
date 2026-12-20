@@ -63,7 +63,7 @@ func solution2(points []Point) string {
 }
 
 func Solution(day string) (string, string) {
-	points := utils.GetInputPathLinesFormatted(day, func(s string) Point {
+	points := utils.GetDayInputLinesFormatted(day, func(s string) Point {
 		coords := strings.Split(s, ",")
 		X, _ := strconv.Atoi(coords[0])
 		Y, _ := strconv.Atoi(coords[1])

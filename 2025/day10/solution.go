@@ -25,7 +25,7 @@ func solution1(inputs []input) string {
 }
 
 func Solution(day string) (string, string) {
-	inputs := utils.GetInputPathLinesFormatted(day, formatInput)
+	inputs := utils.GetDayInputLinesFormatted(day, formatInput)
 
 	return solution1(inputs), ""
 }

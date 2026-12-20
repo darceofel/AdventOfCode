@@ -9,7 +9,7 @@ import (
 
 func solution1(day string) string {
 	pattern := regexp.MustCompile(`\s+`)
-	lines := utils.GetInputPathLinesFormatted(day, func(line string) []string {
+	lines := utils.GetDayInputLinesFormatted(day, func(line string) []string {
 		line = strings.TrimSpace(line)
 		return pattern.Split(line, -1)
 	})
@@ -34,7 +34,7 @@ func solution1(day string) string {
 }
 
 func solution2(day string) string {
-	lines := utils.GetInputPathLines(day)
+	lines := utils.GetDayInputLines(day)
 
 	lastLine := strings.TrimSpace(lines[len(lines)-1])
 	lastLineSplit := regexp.MustCompile(`\s+`).Split(lastLine, -1)
