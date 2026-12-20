@@ -1,6 +1,7 @@
 package main
 
 import (
+	"advent_of_code/2026/day2"
 	"advent_of_code/2026/day1"
 	"advent_of_code/utils"
 	"fmt"
@@ -8,6 +9,7 @@ import (
 )
 
 var solutions = map[string]func(string) (string, string){
+	"2": day2.Solution,
 	"1": day1.Solution,
 }
 
